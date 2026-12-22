@@ -2,21 +2,11 @@
 
 **Recursive self-improvement. Open to inspection.**
 
-What happens when an AI improves the way it improves itself?
+**The demonstrated result:** when evidence behind an inherited research policy was questioned, a lineage-aware projector propagated that doubt through three generations and blocked a fourth-generation admission probe. The frozen RSI-005 experiment passed its preregistered test without changing installed references or receipts.
 
-One version can learn something and pass that lesson to the next version. But what if the original lesson turns out to be wrong?
+The project asks whether AI can preserve useful lessons without propagating mistaken foundations. The initial approach failed; the subsequent lineage-aware result identifies a specific mechanism that worked under the tested conditions. The full experimental history, including the failed and stopped runs, is preserved below.
 
-Does the mistake keep spreading?
-
-That’s what this project tested.
-
-The first setup failed. It kept trusting an inherited conclusion after the evidence behind it had been questioned.
-
-In a later test, a new setup handled that specific problem correctly: the doubt traveled forward, and the next inheritance was blocked.
-
-Then the research hit its stop rule.
-
-We did **not** prove that the AI became more productive at improving itself.
+**Scope:** this is a finite computational result, not proof of improved recursive productivity or independent replication. The productivity question remains unanswered.
 
 Everything is here so you can see what happened for yourself.
 
